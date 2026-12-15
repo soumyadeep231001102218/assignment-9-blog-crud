@@ -1,0 +1,40 @@
+{
+  "blogs": [
+    {
+      "id": "blog-1",
+      "title": "Architecting Scalable React Applications with Clean State Boundaries",
+      "author": "Soumyadeep Paul",
+      "category": "Engineering",
+      "summary": "Practical guidelines on separating server cache, UI state, and reusable hooks without over-engineering your frontend codebase.",
+      "content": "Modern React applications grow quickly from a handful of components into multi-view experiences with asynchronous data fetching, optimistic updates, and complex form validation.\n\nThe key to keeping a codebase maintainable is establishing clear state boundaries early. Keep local UI state—such as modal visibility, active tabs, and controlled form inputs—close to the component that owns it. Promote shared application state only when multiple distant branches genuinely need synchronized access.\n\nWhen working with REST APIs through Axios, centralize request configuration, interceptors, and error normalization inside a dedicated API service layer. Components should receive clean domain objects or descriptive error messages rather than parsing raw HTTP status codes everywhere.\n\nFinally, pair every asynchronous workflow with three explicit visual states: a loading indicator while requests are in flight, a helpful empty state when collections contain zero items, and an actionable error banner with a retry button whenever a network failure occurs.",
+      "imageUrl": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "https://www.youtube.com/watch?v=Tn6-PIqc4UM",
+      "createdAt": "2026-11-28T10:30:00.000Z",
+      "updatedAt": "2026-11-28T10:30:00.000Z"
+    },
+    {
+      "id": "blog-2",
+      "title": "Design Systems in Practice: Typography, Rhythm, and Accessible Contrast",
+      "author": "Ananya Roy",
+      "category": "Design",
+      "summary": "How subtle spacing scales, serif-sans pairings, and WCAG contrast ratios transform developer tools into memorable products.",
+      "content": "Great developer software feels effortless because visual hierarchy answers every question before the user starts hunting for buttons. Strong typography starts with deliberate pairing: an expressive display face for headlines combined with a neutral geometric sans-serif for controls, metadata, and tables.\n\nConsistency relies on a disciplined spacing scale. Using multiples of 4px or 8px across padding, card gaps, and section margins creates calm rhythm even when dense analytics or media embeds appear side by side.\n\nNever treat contrast as an afterthought. Muted secondary labels still need readable luminance against dark and light surfaces, and interactive badges for status or categories should communicate meaning through both text and color.",
+      "imageUrl": "https://images.unsplash.com/photo-1545235617-9465d2a55698?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "",
+      "createdAt": "2026-12-03T14:15:00.000Z",
+      "updatedAt": "2026-12-03T14:15:00.000Z"
+    },
+    {
+      "id": "blog-3",
+      "title": "RESTful Mock Backends with JSON Server & Axios Interceptors",
+      "author": "Rohan Chatterjee",
+      "category": "Backend & APIs",
+      "summary": "Rapidly prototype full CRUD workflows using db.json collections, realistic latency simulation, and structured error recovery.",
+      "content": "Waiting for backend endpoints shouldn't block frontend iteration. With JSON Server and a simple db.json file, frontend teams get full REST endpoints—GET, POST, PUT, PATCH, and DELETE—in seconds.\n\nCombine JSON Server with Axios to test search query filtering, payload validation, and optimistic UI feedback. Adding an error-simulation toggle lets QA engineers and reviewers verify loading spinners, empty states, and retry flows without shutting down services manually.",
+      "imageUrl": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=1200&q=80",
+      "videoUrl": "https://commondatastorage.googleapis.com/gtv-videos-bucket/sample/ForBiggerBlazes.mp4",
+      "createdAt": "2026-12-10T09:00:00.000Z",
+      "updatedAt": "2026-12-10T09:00:00.000Z"
+    }
+  ]
+}
