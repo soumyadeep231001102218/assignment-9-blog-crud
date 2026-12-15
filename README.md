@@ -16,3 +16,6 @@ npm install
 npm run server   # Starts JSON Server at http://localhost:3001
 npm run dev      # Starts Vite dev server
 ```
+
+## Live Deployment
+Once deployed, the live site can be viewed at: [https://soumyadeep231001102218.github.io/assignment-9-blog-crud/](https://soumyadeep231001102218.github.io/assignment-9-blog-crud/)
